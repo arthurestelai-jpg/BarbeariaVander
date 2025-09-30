@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatos - Barbearia Vintage</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="produtos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+<body>
+    
+    <header>
+        <div class="caixa">
+        <h1><img src="img/logo.png"></h1>
+        
+        <nav>       
+        <ul> 
+            <li><a href="index.html">Home</a></li> 
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="Contato.html">Contato</a></li> 
+        </ul>
+        </nav>
+        </div>
+    </header>
+
+
+    <main class="contato">
+        <h2 class="titulo-principal">Agende Seu Horário</h2>
+        
+        <div class="container-contato">
+            <section class="formulario-contato">
+                <form>
+                    <div class="campo">
+                        <label for="nome">Nome Completo:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="telefone">Telefone:</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required>
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="cidade">Sua Cidade:</label>
+                        <input type="text" id="cidade" name="cidade" placeholder="Onde você está localizado" required>
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="horario">Horário Preferencial:</label>
+                        <select id="horario" name="horario" required>
+                            <option value="" disabled selected>Selecione um horário</option>
+                            <option value="manha">Manhã (9h - 12h)</option>
+                            <option value="tarde">Tarde (13h - 17h)</option>
+                            <option value="noite">Noite (17h - 20h)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="servico">Serviço de interesse:</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="servico" value="cabelo">
+                                <span class="checkmark"></span>
+                                Corte de Cabelo
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="servico" value="barba">
+                                <span class="checkmark"></span>
+                                Corte de Barba
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="servico" value="combo">
+                                <span class="checkmark"></span>
+                                Cabelo + Barba
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="servico" value="pigmentacao">
+                                <span class="checkmark"></span>
+                                Pigmentação
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="servico" value="spa">
+                                <span class="checkmark"></span>
+                                SPA Capilar
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="mensagem">Mensagem ou Observações:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Alguma observação especial ou preferência de corte..."></textarea>
+                    </div>
+                    
+                    <div class="campo">
+                        <label class="checkbox-container">
+                            <input type="checkbox" name="newsletter" required>
+                            <span class="checkmark"></span>
+                            Desejo receber novidades e promoções por e-mail
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="botao-enviar">
+                        <i class="far fa-paper-plane"></i> Enviar Agendamento
+                    </button>
+                </form>
+            </section>
+
+            <section class="informacoes-contato">
+                <h3>Nossos Contatos</h3>
+                
+                <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <p class="info-titulo">Telefone</p>
+                        <p>(11) 9999-9999</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <div>
+                        <p class="info-titulo">WhatsApp</p>
+                        <p>(11) 98888-8888</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <i class="far fa-envelope"></i>
+                    <div>
+                        <p class="info-titulo">E-mail</p>
+                        <p>contato@barbeariavintage.com.br</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <p class="info-titulo">Endereço</p>
+                        <p>Rua da Barbearia, 123<br>Centro - São Paulo/SP</p>
+                    </div>
+                </div>
+                
+                <div class="horario-funcionamento">
+                    <h3>Horário de Funcionamento</h3>
+                    <p><strong>Segunda a Sexta:</strong> 9h às 20h</p>
+                    <p><strong>Sábado:</strong> 9h às 18h</p>
+                    <p><strong>Domingo:</strong> 10h às 15h</p>
+                </div>
+                
+                <div class="redes-sociais">
+                    <h3>Siga-nos</h3>
+                    <div class="icones-redes">
+                        <a href="#" class="icone-rede"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="icone-rede"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="icone-rede"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+      <footer>
+        <img src="img/logo-branco.png">  
+        <p class="copyright">&copy;2025 VANDER  </p>
+    </footer>
